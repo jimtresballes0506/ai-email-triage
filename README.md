@@ -79,9 +79,13 @@ flowchart LR
 
 ## Demo & Screenshots
 
-> **Next step:** Drop your sanitized screenshots into `assets/` (see [`assets/README.md`](assets/README.md)) and update the links below.
+### 1. Make.com Scenario Overview (with Auto-Retry Error Handler & Urgent Filter)
+![Make.com Scenario Overview](assets/scenario-overview.png)
 
-- **Make Scenario Overview:** *(add `assets/scenario-overview.png`)*
-- **Google Sheets Triage Log:** *(add `assets/google-sheets-log.png`)*
-- **Slack Urgent Alert:** *(add `assets/slack-urgent-alert.png`)*
-- **Video Walkthrough (60–90s):** *(add Loom / screen recording link here)*
+### 2. Instant Slack Alert for Urgent Client Emails
+![Slack Urgent Email Alert](assets/slack-urgent-alert.png)
+
+### 3. Google Sheets Triage Log (`AI Email Triage Log`)
+![Google Sheets Triage Log](assets/google-sheets-log.jpg)
+
+- **Video Walkthrough (60–90s):** *(optional — add a Loom / screen recording link here)*
