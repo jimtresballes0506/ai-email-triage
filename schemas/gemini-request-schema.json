@@ -1,0 +1,14 @@
+{
+  "contents": [
+    {
+      "parts": [
+        {
+          "text": "Sample prompt and email payload"
+        }
+      ]
+    }
+  ],
+  "generationConfig": {
+    "responseMimeType": "application/json"
+  }
+}
