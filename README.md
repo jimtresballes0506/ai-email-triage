@@ -86,6 +86,6 @@ flowchart LR
 ![Slack Urgent Email Alert](assets/slack-urgent-alert.png)
 
 ### 3. Google Sheets Triage Log (`AI Email Triage Log`)
-![Google Sheets Triage Log](assets/google-sheets-log.jpg)
+![Google Sheets Triage Log](assets/google-sheets-log.png)
 
 - **Video Walkthrough (60–90s):** *(optional — add a Loom / screen recording link here)*
